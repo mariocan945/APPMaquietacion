@@ -1,0 +1,8 @@
+
+<resources>
+
+    <style name="Theme.LayoutExamples" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here. -->
+    </style>
+
+</resources>
